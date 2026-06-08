@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>My Portfolio</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+    <div class="container">
+
+        <h1>Jagarlamudi Sree Harshini</h1>
+
+        <h2>Artificial Intelligence & Data Science Student</h2>
+
+        <p><b>Email:</b> sreeharshini@example.com</p>
+        <p><b>Location:</b> India</p>
+
+        <hr>
+
+        <h3>About Me</h3>
+        <p>
+            I am a passionate B.Tech student specializing in Artificial Intelligence and Data Science.
+            I enjoy building small projects using Python and exploring real-world applications of AI.
+            I am currently improving my skills in web development and machine learning.
+        </p>
+
+        <h3>Education</h3>
+        <ul>
+            <li>B.Tech – Artificial Intelligence & Data Science</li>
+            <li>Intermediate – MPC</li>
+            <li>Schooling – SSC</li>
+        </ul>
+
+        <h3>Skills</h3>
+        <ul>
+            <li>Python Programming</li>
+            <li>Flask Web Development</li>
+            <li>HTML & CSS</li>
+            <li>Data Analytics</li>
+            <li>Machine Learning Basics</li>
+        </ul>
+
+        <h3>Projects</h3>
+        <ul>
+    
+            <li>📊 Sales Data Analysis using Python</li>
+        
+            <li>🌐 Personal Portfolio Website using Flask</li>
+        </ul>
+
+        <h3>Achievements</h3>
+        <ul>
+            <li>Completed Python Basics Certification</li>
+            <li>Participated in AI workshop</li>
+            <li>Built mini Flask web apps</li>
+            <li>Future interns internship using power BI for data visulaization</li>
+        </ul>
+
+        <h3>Contact Me</h3>
+
+        <form method="POST">
+
+            <label>Name:</label><br>
+            <input type="text" name="name" required><br><br>
+
+            <label>Email:</label><br>
+            <input type="email" name="email" required><br><br>
+
+            <label>Message:</label><br>
+            <textarea name="message" rows="4" placeholder="Write your message here"></textarea><br><br>
+
+            <button type="submit">Submit</button>
+
+        </form>
+
+        <p>{{ message }}</p>
+
+    </div>
+
+</body>
+</html>
